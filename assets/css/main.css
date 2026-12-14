@@ -173,11 +173,13 @@ h2 {
 }
 
 h3 {
+    color: #00c7ff;
     font-size: 1.75em;
     line-height: 1.5em;
 }
 
 h4 {
+    color: #0b95bf;
     font-size: 1.25em;
     line-height: 1em;
 
@@ -2479,12 +2481,6 @@ ul.list-icons li:before {
     text-align: center;
     top: 0;
     width: 2.5em;
-}
-ul.list-icons h4 {
-    color: #2293b9;
-    font-size: 1.25em;
-    line-height: 1em;
-
 }
 
 ul.feature-icons {
