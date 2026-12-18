@@ -9,14 +9,13 @@
     <title>Liz Kintzel: Genesis et Civitas</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
 <body class="is-preload">
 
 <!-- Header -->
 <section id="header">
     <header>
-        <span class="image avatar"><img src="images/lizart.png" alt="" /></span>
         <h1 id="logo"><a href="#">Liz Kintzel</a></h1>
         <p>Genesis et Civitas</p>
     </header>
@@ -25,17 +24,11 @@
             <li><a href="#Overview" class="active">Overview</a></li>
             <li><a href="#tech">Technical Aspects</a></li>
             <li><a href="#Gallery">Gallery</a></li>
-            <li><a href="index.html#Civitas"> ← back to Main Page</a></li>
-            <li><a href="index.html#Contact">Contact</a></li>
+            <li><a href="../index.html#Civitas"> ← back to Main Page</a></li>
+            <li><a href="../index.html#Contact">Contact</a></li>
         </ul>
     </nav>
-    <footer>
-        <ul class="feature-icons">
-            <li><a href="mailto: ElisabethKintzel@gmx.de" target="_blank"  class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-            <li><a href="https://github.com/chaotic-pan" target="_blank"  class="icon brands fa-github"><span class="label">Github</span></a></li>
-            <li><a href="https://www.linkedin.com/in/elisabeth-kintzel-b44074201/" target="_blank"  class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-        </ul>
-    </footer>
+    <sidebar-footer></sidebar-footer>
 </section>
 
 <!-- Wrapper -->
@@ -47,11 +40,11 @@
         <!-- About -->
         <section id="Overview">
             <div class="image main" data-position="right">
-                <img src="images/Civitas/map.png" alt="" />
+                <img src="../images/Civitas/map.png" alt="" />
             </div>
             <div class="container">
                 <p>
-                    <a href="index.html#Civitas" target="_self" class="back">
+                    <a href="../index.html#Civitas" target="_self" class="back">
                         ← back to Main Page</a>
                 </p>
                 
@@ -70,7 +63,7 @@
                     But with that idea at the core and 8 people on our hands, we decided to split this project into two, 
                     each one working on one  of the two core modes of our game.
                     <br> <br>
-                    <img src="images/Civitas/Genesis_LogoText.png" style="width:40%"><br>
+                    <img src="../images/Civitas/Genesis_LogoText.png" style="width:40%"><br>
                     The first phase, created by our sister-project Genesis, was the generation of a world map.
                     Their primary goal was to create a procedural generation where each processing step is 
                     more and more dependent on the previous ones. For that, they simulated the individual steps of 
@@ -79,7 +72,7 @@
                     little randomness as possible and instead emulating real geological and meteorological processes 
                     in an abstract matter. 
                     <br> <br>
-                    <img src="images/Civitas/Civitas_Logo_Text.png" style="width:40%"><br>
+                    <img src="../images/Civitas/Civitas_Logo_Text.png" style="width:40%"><br>
                     At the end of the Genesis phase, a finished world map has been created, which is then exported
                     with all its parameters: A heightmap, temperature-maps, ground types, flora and fauna.
                     Then, at the beginning of Civitas, this world gets imported and converted to be further played on.
@@ -91,7 +84,7 @@
                 </p>
 
                 <p>
-                    <a href="index.html#Civitas" target="_self" class="back">
+                    <a href="../index.html#Civitas" target="_self" class="back">
                         ← back to Main Page</a> <br>
                 </p>
                 
@@ -103,7 +96,7 @@
                 <h3> Technical Aspects </h3>
                 <p>
                     Many challenges derived from our separate systems. Although it was advantageous to create player 
-                    interaction, connectivity with the map and NPC logic separately, we often struggled to bring 
+                    interaction, connectivity with the map, and NPC logic separately, we often struggled to bring 
                     everything together. We surpassed these challenges by more regular meetings and more communication 
                     about git branches and tasks. <br>
                     Another issue encountered during our work was the intractability of the player. We struggled to 
@@ -114,27 +107,27 @@
                     members had to unexpectedly leave the project, we had to re-evaluate and prioritise tasks. Splitting 
                     the workload from five people to four was challenging but possible thanks to communication and collaboration.
                     <br><br>
-                    In this project I had two major topic i was responsible for: the creation and implementation of the NPCs, 
+                    In this project I was responsible for two major topics: the creation and implementation of the NPCs, 
                     and the import and conversion of the Genesis map data: <br>
                 </p>
                     <ul class="text">
                         <li> Genesis data <ul>
                             <li> importing world data and generating map geometry from it </li>
-                            <li> mapping genesis data to NPC needs (e.g. water->thirst, fertility->hunger)  </li>
-                            <li> converting continuous map values to a discreet hexagonal grid </li>
+                            <li> mapping genesis data to NPC needs (e.g. water→thirst, groundd fertility→hunger)  </li>
+                            <li> converting continuous map values to a discreet <b>Hexagonal Grid</b> </li>
                             <li> modifying specific genesis values via player skills </li>
                         </ul></li>
                         <li> NPCs <ul>
                             <li> modeling, rigging of NPC models </li>
                             <li> animation of several actions including: walking, tool usage, swimming, sailing, praying, 
                                 talking, dancing, idling, etc. </li>
-                            <li> pathfinding and movement across a hexagonal grid with varying traversing costs</li>
-                            <li> civilisation behaviour: seeking resources, settling, splitting, merging, dying </li>
+                            <li> <b>Pathfinding and Movement</b> across a hexagonal grid with varying traversing costs</li>
+                            <li> <b>Civilisation Behaviour</b>: seeking resources, settling, splitting, merging, dying </li>
                             <li> modeling of buildings + ruined building variants</li>
                         </ul></li>
                     </ul>
                 <p>
-                    <br> <a href="index.html#Civitas" target="_self" class="back">
+                    <br> <a href="../index.html#Civitas" target="_self" class="back">
                         ← back to Main Page</a>
                 </p>
                 
@@ -148,44 +141,44 @@
 
                 <table>
                     <tr class="image">
-                        <td><img src="images/Civitas/axe.gif" style="width:100%">
+                        <td><img src="../images/Civitas/axe.gif" style="width:100%">
                             <div class="ImgSub">Tree-chopping animation</div></td>
-                        <td><img src="images/Civitas/hoe.gif" style="width:100%">
+                        <td><img src="../images/Civitas/hoe.gif" style="width:100%">
                             <div class="ImgSub">Farming animation</div></td>
-                        <td><img src="images/Civitas/pickaxe.gif" style="width:100%">
+                        <td><img src="../images/Civitas/pickaxe.gif" style="width:100%">
                             <div class="ImgSub">Mining animation</div></td>
                     </tr>
                     <tr class="image">
-                        <td><img src="images/Civitas/walk.gif" style="width:100%">
+                        <td><img src="../images/Civitas/walk.gif" style="width:100%">
                             <div class="ImgSub">Walking animation</div></td>
-                        <td><img src="images/Civitas/preach.gif" style="width:100%">
+                        <td><img src="../images/Civitas/preach.gif" style="width:100%">
                             <div class="ImgSub">Saviour Preaching animation</div></td>
-                        <td><img src="images/Civitas/Party.gif" style="width:100%">
+                        <td><img src="../images/Civitas/Party.gif" style="width:100%">
                             <div class="ImgSub">Dancing animations variants</div></td>
                     </tr>
                 </table>
                 <table class="image">
                     <tr>
-                        <td style="width:50%"><img src="images/Civitas/boats1.png" style="width:100%"></td>
-                        <td style="width:50%"> <img src="images/Civitas/boats2.png" style="width:100%"></td>
+                        <td style="width:50%"><img src="../images/Civitas/boats1.png" style="width:100%"></td>
+                        <td style="width:50%"> <img src="../images/Civitas/boats2.png" style="width:100%"></td>
                     </tr>
                 </table>
                 <div class="ImgSub">traveling NPCs crossing water via boats</div>
                 
-                <img src="images/Civitas/ruin.png" style="width:100%">
+                <img src="../images/Civitas/ruin.png" style="width:100%">
                 <div class="ImgSub">ruined city with dead population</div>
                 
-                <img src="images/Civitas/skilltree.png" style="width:100%">
+                <img src="../images/Civitas/skilltree.png" style="width:100%">
                 <div class="ImgSub">unlockable skill tree</div>
 
                 <table class="image">
                     <tr>
-                        <td style="width:50%"><img src="images/Civitas/heatmap1.png" style="width:100%"></td>
-                        <td style="width:50%"><img src="images/Civitas/heatmap2.png" style="width:100%"></td>
+                        <td style="width:50%"><img src="../images/Civitas/heatmap1.png" style="width:100%"></td>
+                        <td style="width:50%"><img src="../images/Civitas/heatmap2.png" style="width:100%"></td>
                     </tr>
                     <tr>
-                        <td style="width:50%"><img src="images/Civitas/heatmap3.png" style="width:100%"></td>
-                        <td style="width:50%"><img src="images/Civitas/heatmap4.png" style="width:100%"></td>
+                        <td style="width:50%"><img src="../images/Civitas/heatmap3.png" style="width:100%"></td>
+                        <td style="width:50%"><img src="../images/Civitas/heatmap4.png" style="width:100%"></td>
                     </tr>
                 </table>
                 <div class="ImgSub">heatmap overlays visualizing map data</div>
@@ -193,27 +186,27 @@
                 <h4 align="center"> Promotional posters created for our booths at our uni's project fair: </h4>
                 <table>
                     <tr>
-                        <td style="width:33%"><img src="images/Civitas/Earth.png" style="width:100%"></td>
-                        <td style="width:33%"> <img src="images/Civitas/Land.png" style="width:100%"></td>
-                        <td style="width:33%"> <img src="images/Civitas/Weather.png" style="width:100%"></td>
+                        <td style="width:33%"><img src="../images/Civitas/Earth.png" style="width:100%"></td>
+                        <td style="width:33%"> <img src="../images/Civitas/Land.png" style="width:100%"></td>
+                        <td style="width:33%"> <img src="../images/Civitas/Weather.png" style="width:100%"></td>
                     </tr>
                     <tr>
-                        <td><img src="images/Civitas/Export.png" style="width:320%"></td>
+                        <td><img src="../images/Civitas/Export.png" style="width:320%"></td>
                     </tr>
                     <tr>
-                        <td><img src="images/Civitas/CivitasONLY-1.png" style="width:320%"></td>
+                        <td><img src="../images/Civitas/CivitasONLY-1.png" style="width:320%"></td>
                     </tr>
                     <tr>
-                        <td><img src="images/Civitas/CivitasONLY-2.png" style="width:320%"></td>
+                        <td><img src="../images/Civitas/CivitasONLY-2.png" style="width:320%"></td>
                     </tr>
                     <tr>
-                        <td><img src="images/Civitas/CivitasONLY-3.png" style="width:320%"></td>
+                        <td><img src="../images/Civitas/CivitasONLY-3.png" style="width:320%"></td>
                     </tr>
                    
                 </table>
               
                 <p>
-                    <a href="index.html#Civitas" target="_self" class="back">
+                    <a href="../index.html#Civitas" target="_self" class="back">
                         ← back to Main Page</a> <br>
                 </p>
                 
@@ -221,26 +214,20 @@
         </section>
         
     </div>
-
-    <!-- Footer -->
-    <section id="footer">
-        <div class="container">
-            <ul class="copyright">
-                <li>last updated: 20.04.2026 </li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-            </ul>
-        </div>
-    </section>
+    
+    <page-footer></page-footer>
 
 </div>
 
 <!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jquery.scrollex.min.js"></script>
-<script src="assets/js/jquery.scrolly.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/jquery.scrollex.min.js"></script>
+<script src="../assets/js/jquery.scrolly.min.js"></script>
+<script src="../assets/js/browser.min.js"></script>
+<script src="../assets/js/breakpoints.min.js"></script>
+<script src="../assets/js/util.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/footer.js" type="text/javascript" defer></script>
 
 </body>
 </html>

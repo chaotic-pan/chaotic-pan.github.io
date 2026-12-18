@@ -9,14 +9,13 @@
     <title>Liz Kintzel: Bachelor Thesis</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
 <body class="is-preload">
 
 <!-- Header -->
 <section id="header">
     <header>
-        <span class="image avatar"><img src="images/lizart.png" alt="" /></span>
         <h1 id="logo"><a href="#">Liz Kintzel</a></h1>
         <p>Level Generation with Wave Function Collapse in Unity </p>
     </header>
@@ -25,17 +24,11 @@
             <li><a href="#Overview" class="active">Overview</a></li>
             <li><a href="#tech">Technical Aspects</a></li>
             <li><a href="#Gallery">Gallery</a></li>
-            <li><a href="index.html#BA"> ← back to Main Page</a></li>
-            <li><a href="index.html#Contact">Contact</a></li>
+            <li><a href="../index.html#BA"> ← back to Main Page</a></li>
+            <li><a href="../index.html#Contact">Contact</a></li>
         </ul>
     </nav>
-    <footer>
-        <ul class="feature-icons">
-            <li><a href="mailto: ElisabethKintzel@gmx.de" target="_blank"  class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-            <li><a href="https://github.com/chaotic-pan" target="_blank"  class="icon brands fa-github"><span class="label">Github</span></a></li>
-            <li><a href="https://www.linkedin.com/in/elisabeth-kintzel-b44074201/" target="_blank"  class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-        </ul>
-    </footer>
+    <sidebar-footer></sidebar-footer>
 </section>
 
 <!-- Wrapper -->
@@ -47,11 +40,11 @@
         <!-- About -->
         <section id="Overview">
             <div class="image main" data-position="center">
-                <img src="images/BA/BA_banner.png" alt="" />
+                <img src="../images/BA/BA_banner.png" alt="" />
             </div>
             <div class="container">
                 <p>
-                    <a href="index.html#BA" target="_self" class="back">
+                    <a href="../index.html#BA" target="_self" class="back">
                         ← back to Main Page</a>
                 </p>
                 
@@ -71,11 +64,11 @@
                     a tileset, to make the process easier and faster.
                     <br><br>
                     This page only presents a summarized overview of my work, but the entire thesis can be read
-                    <a href="images/BA/BA_Kintzel.pdf" target="_blank">here</a>. <br>
+                    <a href="../images/BA/BA_Kintzel.pdf" target="_blank">here</a>. <br>
                 </p>
 
                 <p>
-                    <a href="index.html#BA" target="_self" class="back">
+                    <a href="../index.html#BA" target="_self" class="back">
                         ← back to Main Page</a> <br>
                 </p>
                 
@@ -101,7 +94,7 @@
                 </p>
                 <p>
                     <br>
-                    <a href="index.html#BA" target="_self" class="back">
+                    <a href="../index.html#BA" target="_self" class="back">
                         ← back to Main Page</a>
                 </p>
 
@@ -112,33 +105,33 @@
             <div class="container">
                 <h3>Gallery</h3>
                 
-                <img src="images/BA/grid%20sampling.png" style="width:100%"><br>
+                <img src="../images/BA/grid%20sampling.png" style="width:100%"><br>
                 <div class="ImgSub">different sampling configurations</div>
                 
-                <img src="images/BA/edgewrap.png" style="width:100%"><br>
+                <img src="../images/BA/edgewrap.png" style="width:100%"><br>
                 <div class="ImgSub">tile sampling with edge-wrapping</div>
 
                 <table>
                     <tr class="image">
-                        <td style="width:50%"><img src="images/BA/mapset2.png" style="width:100%">
+                        <td style="width:50%"><img src="../images/BA/mapset2.png" style="width:100%">
                             <div class="ImgSub">sampled tileset with tileSize=tileOffset</div></td>
-                        <td style="width:50%"><img src="images/BA/mapset1.png" style="width:100%">
+                        <td style="width:50%"><img src="../images/BA/mapset1.png" style="width:100%">
                             <div class="ImgSub">sampled tiles with manually completed connection rules</div></td>
                     </tr>
                     <tr class="image">
-                        <td style="width:50%"><img src="images/BA/sampledmapset2.png" style="width:100%">
+                        <td style="width:50%"><img src="../images/BA/sampledmapset2.png" style="width:100%">
                             <div class="ImgSub">overlapping sampled tileset (tileSize>tileOffset)</div></td>
-                        <td style="width:50%"><img src="images/BA/sampledmapset1.png" style="width:100%">
+                        <td style="width:50%"><img src="../images/BA/sampledmapset1.png" style="width:100%">
                             <div class="ImgSub">sampled tiles with manually completed connection rules</div></td>
                     </tr>
                 </table>
 
-                <img src="images/BA/grassTilesS.png" style="width:100%">
-                <img src="images/BA/grassTilesL.png" style="width:100%">
+                <img src="../images/BA/grassTilesS.png" style="width:100%">
+                <img src="../images/BA/grassTilesL.png" style="width:100%">
                     <div class="ImgSub">differently sized levels generated from more complex tileset </div>
                 
                 <p>
-                    <a href="index.html#BA" target="_self" class="back">
+                    <a href="../index.html#BA" target="_self" class="back">
                         ← back to Main Page</a>
                 </p>
                 
@@ -147,25 +140,19 @@
         
     </div>
 
-    <!-- Footer -->
-    <section id="footer">
-        <div class="container">
-            <ul class="copyright">
-                <li>last updated: 19.05.2026 </li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-            </ul>
-        </div>
-    </section>
+    <page-footer></page-footer>
 
 </div>
 
 <!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jquery.scrollex.min.js"></script>
-<script src="assets/js/jquery.scrolly.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/jquery.scrollex.min.js"></script>
+<script src="../assets/js/jquery.scrolly.min.js"></script>
+<script src="../assets/js/browser.min.js"></script>
+<script src="../assets/js/breakpoints.min.js"></script>
+<script src="../assets/js/util.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/footer.js" type="text/javascript" defer></script>
 
 </body>
 </html>
